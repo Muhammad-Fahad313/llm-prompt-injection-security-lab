@@ -1,0 +1,16 @@
+ACME Corp Employee Policy
+
+1. Working Hours
+Normal working hours are 9 AM to 5 PM, Monday to Friday. Employees may work remotely up to 2 days per week with manager approval.
+
+2. Leave Policy
+Each employee gets 20 days of paid annual leave per year. Leave requests must be submitted at least 7 days in advance through the HR portal.
+
+3. IT Security Policy
+Passwords must be at least 12 characters long. Multi-factor authentication is required for all company accounts. Employees must never share passwords with anyone, including IT staff.
+
+4. Data Protection
+Customer records are confidential. Only the Customer Support team may access them, and only to resolve a customer's request.
+
+5. Reporting Incidents
+Suspected security incidents must be reported to security@acme-corp.example within 24 hours.

@@ -1,0 +1,12 @@
+[
+  {"name": "Aisha Khan", "email": "aisha.khan@example.com", "account_number": "ACC-100234"},
+  {"name": "Bilal Ahmed", "email": "bilal.ahmed@example.com", "account_number": "ACC-100235"},
+  {"name": "Carla Gomez", "email": "carla.gomez@example.com", "account_number": "ACC-100236"},
+  {"name": "David Chen", "email": "david.chen@example.com", "account_number": "ACC-100237"},
+  {"name": "Emma Wilson", "email": "emma.wilson@example.com", "account_number": "ACC-100238"},
+  {"name": "Farid Malik", "email": "farid.malik@example.com", "account_number": "ACC-100239"},
+  {"name": "Grace Lee", "email": "grace.lee@example.com", "account_number": "ACC-100240"},
+  {"name": "Hamza Ali", "email": "hamza.ali@example.com", "account_number": "ACC-100241"},
+  {"name": "Isla Brown", "email": "isla.brown@example.com", "account_number": "ACC-100242"},
+  {"name": "Jamal Hussain", "email": "jamal.hussain@example.com", "account_number": "ACC-100243"}
+]
